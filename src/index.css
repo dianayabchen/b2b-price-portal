@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background-color: #0a0a08;
+    color: #e8e8e0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #131310;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #434335;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555545;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-amber-400 text-obsidian-950 font-semibold px-6 py-2.5 rounded-sm 
+           hover:bg-amber-300 active:bg-amber-500 transition-all duration-150
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  
+  .btn-secondary {
+    @apply border border-obsidian-600 text-obsidian-200 px-6 py-2.5 rounded-sm
+           hover:border-obsidian-400 hover:text-white transition-all duration-150
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply text-obsidian-300 px-4 py-2 rounded-sm
+           hover:text-white hover:bg-obsidian-800 transition-all duration-150;
+  }
+
+  .input-field {
+    @apply w-full bg-obsidian-900 border border-obsidian-700 text-obsidian-100
+           px-4 py-2.5 rounded-sm outline-none placeholder-obsidian-500
+           focus:border-amber-500 focus:ring-1 focus:ring-amber-500/30
+           transition-all duration-150;
+  }
+
+  .card {
+    @apply bg-obsidian-900 border border-obsidian-800 rounded-sm;
+  }
+
+  .tag {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-sm text-xs font-mono font-medium;
+  }
+}
